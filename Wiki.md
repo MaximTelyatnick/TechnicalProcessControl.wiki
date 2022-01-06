@@ -14,7 +14,7 @@
 <!-- PROJECT LOGO -->
 <div align="center">
   <a href="https://github.com/MaximTelyatnick/TechnicalProcessControlg">
-    <img src="Screenshots/TPC.png" alt="Logo" width="80" height="80">
+    <img src="https://github.com/MaximTelyatnick/TechnicalProcessControl/blob/master/Screenshots/TPC.png" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">TechnicalProcessControl</h3>
@@ -27,7 +27,6 @@
    [About The Project](#about-the-project) •
    <a href="https://www.youtube.com/watch?v=hffeZHG6lZE">View Demo •</a>
    [Installation](#installation) •
-   [Configuration](#configuration) •
    
    </div>
  </div>
@@ -47,13 +46,13 @@ The program supports five types of technical processes.
   The structure editing form allows you to specify the parent links of the structural element, the parent drawing, the current drawing (or call the form for creating a drawing, editing, creating a revision), workflows (and editing operations for workflows).
 </p>
   <a href="https://github.com/MaximTelyatnick/TechnicalProcessControl">
-    <img src="Screenshots/StructuraEditForm.jpg" alt="Main window" width="1372" height="500">
+    <img src="https://github.com/MaximTelyatnick/TechnicalProcessControl/blob/master/Screenshots/StructuraEditForm.jpg" alt="Main window" width="1372" height="500">
   </a>
   <h4 align="center">Structure editing form</h4>
 <p align="left">  The program supports five types of technical processes. </p>
   <div align="center">
   <a href="https://github.com/MaximTelyatnick/TechnicalProcessControlg">
-    <img src="Screenshots/TechnicallProcessesType.jpg" alt="Types of technical processes" width="1000" height="400">
+    <img src="https://github.com/MaximTelyatnick/TechnicalProcessControl/blob/master/Screenshots/TechnicallProcessesType.jpg" alt="Types of technical processes" width="1000" height="400">
   </a>
   <h4 align="center">Types of technical processes</h4>
  </div>
@@ -64,14 +63,14 @@ The program supports five types of technical processes.
 
 <div align="center">
   <a href="https://github.com/MaximTelyatnick/TechnicalProcessControlg">
-    <img src="Screenshots/EditTechnicalProcess.jpg" alt="Process editing form" width="541" height="437">
+    <img src="https://github.com/MaximTelyatnick/TechnicalProcessControl/blob/master/Screenshots/EditTechnicalProcess.jpg" alt="Process editing form" width="541" height="437">
   </a>
   <h4 align="center">Process editing form</h4>
  </div>
  The program contains the following bases: base of drawings, base of materials, base of product details, base of scanned drawings, base of operations.
 <div align="center">
   <a href="https://github.com/MaximTelyatnick/TechnicalProcessControlg">
-    <img src="Screenshots/BasesMenu.jpg" alt="Bases menu" width="1000" height="400">
+    <img src="https://github.com/MaximTelyatnick/TechnicalProcessControl/blob/master/Screenshots/BasesMenu.jpg" alt="Bases menu" width="1000" height="400">
   </a>
   <h4 align="center">Bases menu</h4>
  </div>
